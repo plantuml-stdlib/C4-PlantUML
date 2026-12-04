@@ -13,13 +13,13 @@ LAYOUT_LANDSCAPE()
 ' C4-PlantUML v2.12 fixed a missing rotation bug in Lay_* calls in combination with LAYOUT_LANDSCAPE call
 ' (details see https://github.com/plantuml-stdlib/C4-PlantUML/issues/376)
 ' If older diagrams should remain unchanged the bugfix can be deactivated with following statement
-'     !NO_LAY_ROTATE = 1
+'     !$NO_LAY_ROTATE = 1
 ' Or if the conversion is started via command line with following argument
-'     -NO_LAY_ROTATE=1
+'     -$NO_LAY_ROTATE=1
 ' like
-'    java -jar plantuml.jar -NO_LAY_ROTATE=1 ...
+'    java -jar plantuml.jar -$NO_LAY_ROTATE=1 ...
 
-!NO_LAY_ROTATE = 1
+!$NO_LAY_ROTATE = 1
 
 Person(x, "X")
 System(sUp, "S up")

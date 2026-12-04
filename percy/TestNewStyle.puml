@@ -1,6 +1,6 @@
 @startuml
 ' activates new style. It has to be set before a theme or a C4_* file is included
-!NEW_C4_STYLE=1
+!$NEW_C4_STYLE=1
 
 ' convert it with additional command line argument -DRELATIVE_INCLUDE="./.." to use locally
 !if %variable_exists("RELATIVE_INCLUDE")

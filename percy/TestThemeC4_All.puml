@@ -10,7 +10,7 @@
 
 @startuml
 !$UseTheme=C4_blue
-!NEW_C4_STYLE=1
+!$NEW_C4_STYLE=1
 
 !if %variable_exists("RELATIVE_INCLUDE")
   !include ./TestThemeTemplate.puml
@@ -41,7 +41,7 @@
 
 @startuml
 !$UseTheme=C4_brown
-!NEW_C4_STYLE=1
+!$NEW_C4_STYLE=1
 
 !if %variable_exists("RELATIVE_INCLUDE")
   !include ./TestThemeTemplate.puml
@@ -82,7 +82,7 @@
 
 @startuml
 !$UseTheme=C4_green
-!NEW_C4_STYLE=1
+!$NEW_C4_STYLE=1
 
 !if %variable_exists("RELATIVE_INCLUDE")
   !include ./TestThemeTemplate.puml
@@ -143,7 +143,7 @@
 
 @startuml
 !$UseTheme=C4_violet
-!NEW_C4_STYLE=1
+!$NEW_C4_STYLE=1
 
 !if %variable_exists("RELATIVE_INCLUDE")
   !include ./TestThemeTemplate.puml

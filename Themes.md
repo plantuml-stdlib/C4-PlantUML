@@ -10,22 +10,22 @@
 - [📄 Layout Options](LayoutOptions.md#layout-options)
 - [📄 Themes (different styles and languages)](#themes---different-styles-and-languages)
   - [Additional styles](#additional-styles)
-    - [Rounded rectangle style (without color changes, `!ROUNDED_STYLE=1`)](#rounded-rectangle-style-without-color-changes-rounded_style1)
-    - [Update basic themes with a new, modernized style (`!NEW_C4_STYLE=1`)](#update-basic-themes-with-a-new-modernized-style-new_c4_style1)
+    - [Rounded rectangle style (without color changes, `!$ROUNDED_STYLE=1`)](#rounded-rectangle-style-without-color-changes-$ROUNDED_STYLE1)
+    - [Update basic themes with a new, modernized style (`!$NEW_C4_STYLE=1`)](#update-basic-themes-with-a-new-modernized-style-$NEW_C4_STYLE1)
   - [Use theme](#use-theme)
   - [List of available C4 style themes](#list-of-available-c4-style-themes)
     - [C4_blue](#c4_blue)
-      - [C4_blue with `!NEW_C4_STYLE=1`](#c4_blue-with-new_c4_style1)
-      - [C4_blue_new (**without** `!NEW_C4_STYLE=1`)](#c4_blue_new-without-new_c4_style1)
+      - [C4_blue with `!$NEW_C4_STYLE=1`](#c4_blue-with-$NEW_C4_STYLE1)
+      - [C4_blue_new (**without** `!$NEW_C4_STYLE=1`)](#c4_blue_new-without-$NEW_C4_STYLE1)
     - [C4_brown](#c4_brown)
-      - [C4_brown_new (**without** `!NEW_C4_STYLE=1`)](#c4_brown_new-without-new_c4_style1)
+      - [C4_brown_new (**without** `!$NEW_C4_STYLE=1`)](#c4_brown_new-without-$NEW_C4_STYLE1)
     - [C4_green](#c4_green)
-      - [C4_green_new (**without** `!NEW_C4_STYLE=1`)](#c4_green_new-without-new_c4_style1)
+      - [C4_green_new (**without** `!$NEW_C4_STYLE=1`)](#c4_green_new-without-$NEW_C4_STYLE1)
     - [C4_sandstone](#c4_sandstone)
     - [C4_superhero](#c4_superhero)
     - [C4_united](#c4_united)
     - [C4_violet](#c4_violet)
-      - [C4_violet_new (**without** `!NEW_C4_STYLE=1`)](#c4_violet_new-without-new_c4_style1)
+      - [C4_violet_new (**without** `!$NEW_C4_STYLE=1`)](#c4_violet_new-without-$NEW_C4_STYLE1)
   - [Matt Weagle themes](#matt-weagle-themes)
   - [Write custom themes](#write-custom-themes)
     - [Following variables could be set in a theme, additional to the skinparams and styles](#following-variables-could-be-set-in-a-theme-additional-to-the-skinparams-and-styles)
@@ -48,20 +48,20 @@
 
 ## Additional styles
 
-### Rounded rectangle style (without color changes, `!ROUNDED_STYLE=1`)
+### Rounded rectangle style (without color changes, `!$ROUNDED_STYLE=1`)
 
 To enable rounded rectangles without changing any colors, use one of the following methods:
 
-- Add `!ROUNDED_STYLE=1` before including any C4_* files
-- Pass the command line argument `-DROUNDED_STYLE=1` to PlantUML
+- Add `!$ROUNDED_STYLE=1` before including any C4_* files
+- Pass the command line argument `-D$ROUNDED_STYLE=1` to PlantUML
 
 > [!WARNING]
-> Place the `!ROUNDED_STYLE=1` statement BEFORE all C4_ `!include` statements.
+> Place the `!$ROUNDED_STYLE=1` statement BEFORE all C4_ `!include` statements.
 
 ```plantuml
 @startuml
 ' activates new style. It has to be set before a theme or a C4_* file is included
-!ROUNDED_STYLE=1
+!$ROUNDED_STYLE=1
  
 !include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
 
@@ -82,14 +82,14 @@ SHOW_LEGEND()
 
 [![Rounded style sample - open link](https://www.plantuml.com/plantuml/svg/JL1DRvj04BtlhvYu1-FA0RdAgLAbK8oIIiH60JVA2IqmhbVQ3xGx55bL_tk7ret3PTXvyzwyD_U1fAVHQB44sP7wAGa3M9mWq5bZ3Dy8JZ80EMWH0XANe_C84kY41i5v_itkcezmL1f11L2sqsEFlRXvtXzsstpRLFLhaN_P210t5n1EH4Fud2HUJl4FHQUn7GFwpbb2It7dJ39eQMTZju5whTeakxijvzRXgKYC38IUMqt63Aai-dYOGuWYVTqVwgP8TzigIyiyMWbHeW_EHh8togvXaSvL1VAId5-iH7LcCTDyTQFjfJz7tMODoqgQGUDo1Ry4yFUs9fgmRUGmiCuBjf0EWrQT9ENiWblPXpMaLHdlyfef7k5Jl86dxzcCfLgxAS0Sy-yvEUCWUSICcXJlWdfInAc0b47Dkm9x-trn5z4_a7KkOmoAPzJ_Krrj7G8pkJxMTLdnr3pqXbvb7f02Ft4kH-_CUuge7lSlJP4_vBij7_0URS_7_GC0 "Rounded style sample")](https://www.plantuml.com/plantuml/uml/JL1DRvj04BtlhvYu1-FA0RdAgLAbK8oIIiH60JVA2IqmhbVQ3xGx55bL_tk7ret3PTXvyzwyD_U1fAVHQB44sP7wAGa3M9mWq5bZ3Dy8JZ80EMWH0XANe_C84kY41i5v_itkcezmL1f11L2sqsEFlRXvtXzsstpRLFLhaN_P210t5n1EH4Fud2HUJl4FHQUn7GFwpbb2It7dJ39eQMTZju5whTeakxijvzRXgKYC38IUMqt63Aai-dYOGuWYVTqVwgP8TzigIyiyMWbHeW_EHh8togvXaSvL1VAId5-iH7LcCTDyTQFjfJz7tMODoqgQGUDo1Ry4yFUs9fgmRUGmiCuBjf0EWrQT9ENiWblPXpMaLHdlyfef7k5Jl86dxzcCfLgxAS0Sy-yvEUCWUSICcXJlWdfInAc0b47Dkm9x-trn5z4_a7KkOmoAPzJ_Krrj7G8pkJxMTLdnr3pqXbvb7f02Ft4kH-_CUuge7lSlJP4_vBij7_0URS_7_GC0)
  
-### Update basic themes with a new, modernized style (`!NEW_C4_STYLE=1`)
+### Update basic themes with a new, modernized style (`!$NEW_C4_STYLE=1`)
 
 In July 2025, [c4model.com](https://c4model.com/) used a new visual style for C4 diagrams. The basic themes (C4_blue [default], C4_brown, C4_green and C4_violet) can now use this updated wireframe styling (internally it swaps background and text colors and uses rounded rectangles).
 
 This new style should work with most existing tag definitions (tag colors are automatically swapped), but in some cases, tag definitions may need manual updates.
 
 > [!WARNING]
-> **This feature is only intended and tested for diagrams using the basic themes** (C4_blue [default], C4_brown, C4_green, and C4_violet). Other themes may have unintended side effects if background and font colors are swapped (`!ROUNDED_STYLE=1` could be a good alternative).  
+> **This feature is only intended and tested for diagrams using the basic themes** (C4_blue [default], C4_brown, C4_green, and C4_violet). Other themes may have unintended side effects if background and font colors are swapped (`!$ROUNDED_STYLE=1` could be a good alternative).  
 >
 > Another side effect is the **changed meaning of the color arguments**: when the new style is enabled, `$bgColor` sets the font color and `$fontColor` sets the background color. This allows automatic migration of existing diagrams.
 >
@@ -97,16 +97,16 @@ This new style should work with most existing tag definitions (tag colors are au
 
 To enable the new style, use one of the following methods:
 
-- Add `!NEW_C4_STYLE=1` before including any C4_* files
-- Pass the command line argument `-DNEW_C4_STYLE=1` to PlantUML
+- Add `!$NEW_C4_STYLE=1` before including any C4_* files
+- Pass the command line argument `-D$NEW_C4_STYLE=1` to PlantUML
 
 > [!WARNING]
-> Place the `!NEW_C4_STYLE=1` statement BEFORE all C4_ `!include` statements.
+> Place the `!$NEW_C4_STYLE=1` statement BEFORE all C4_ `!include` statements.
 
 ```plantuml
 @startuml
 ' activates new style. It has to be set before a theme or a C4_* file is included
-!NEW_C4_STYLE=1
+!$NEW_C4_STYLE=1
  
 !include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
 
@@ -204,23 +204,23 @@ Theme [C4_blue](https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/ma
 
 [![blue theme sample - open link](https://www.plantuml.com/plantuml/svg/hO-noeD048Hxdq8VGBUn-Yj_99s150afmwaR5VRMutQEaBVFcMT8DSF0zy5q1XUHl1GLLlPSzkrZbCJbC-w-N85WVqJHlPfbmvh6P1odNS6APjez1N5wuBLXbcsalgqlntGx3-ITWIDzlLPKcqwIPlwDD6JYJLSs_8kSX3qhx9vj0o-iSnEEIrrkEJy0 "blue theme sample")](https://www.plantuml.com/plantuml/uml/hO-noeD048Hxdq8VGBUn-Yj_99s150afmwaR5VRMutQEaBVFcMT8DSF0zy5q1XUHl1GLLlPSzkrZbCJbC-w-N85WVqJHlPfbmvh6P1odNS6APjez1N5wuBLXbcsalgqlntGx3-ITWIDzlLPKcqwIPlwDD6JYJLSs_8kSX3qhx9vj0o-iSnEEIrrkEJy0)
 
-#### C4_blue with `!NEW_C4_STYLE=1`
+#### C4_blue with `!$NEW_C4_STYLE=1`
 
-C4_blue is one of the basic themes which can be combined with `!NEW_C4_STYLE=1` (the other basic themes C4_brown, C4_green and C4_violet have only a different base color)
+C4_blue is one of the basic themes which can be combined with `!$NEW_C4_STYLE=1` (the other basic themes C4_brown, C4_green and C4_violet have only a different base color)
 
 ```plantuml
-!NEW_C4_STYLE=1
+!$NEW_C4_STYLE=1
 !theme C4_blue from https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/themes
 ```
 
-[![blue theme sample with NEW_C4_STYLE=1 - open link](https://www.plantuml.com/plantuml/png/hS_12eCm383Xkq-X3w1Xu6amS8WtDmPpo4vIDLCXhQL96NlxjNk6dH9-o0UfM9GJhod9haq_rELmxvvjSpeacQoeCGrb98_fo-qwNKKi7m6SUXVB9giVFQERTYDef9Xs3PQKYLpECjCsGbtcjvWUbnQqOa47FvUJR3CJ-Hd_WzfmyO4EMSv43Q568zm7hSK5pLpO-68LjZ2_)](https://www.plantuml.com/plantuml/uml/hS_12eCm383Xkq-X3w1Xu6amS8WtDmPpo4vIDLCXhQL96NlxjNk6dH9-o0UfM9GJhod9haq_rELmxvvjSpeacQoeCGrb98_fo-qwNKKi7m6SUXVB9giVFQERTYDef9Xs3PQKYLpECjCsGbtcjvWUbnQqOa47FvUJR3CJ-Hd_WzfmyO4EMSv43Q568zm7hSK5pLpO-68LjZ2_)
+[![blue theme sample with $NEW_C4_STYLE=1 - open link](https://www.plantuml.com/plantuml/png/hS_12eCm383Xkq-X3w1Xu6amS8WtDmPpo4vIDLCXhQL96NlxjNk6dH9-o0UfM9GJhod9haq_rELmxvvjSpeacQoeCGrb98_fo-qwNKKi7m6SUXVB9giVFQERTYDef9Xs3PQKYLpECjCsGbtcjvWUbnQqOa47FvUJR3CJ-Hd_WzfmyO4EMSv43Q568zm7hSK5pLpO-68LjZ2_)](https://www.plantuml.com/plantuml/uml/hS_12eCm383Xkq-X3w1Xu6amS8WtDmPpo4vIDLCXhQL96NlxjNk6dH9-o0UfM9GJhod9haq_rELmxvvjSpeacQoeCGrb98_fo-qwNKKi7m6SUXVB9giVFQERTYDef9Xs3PQKYLpECjCsGbtcjvWUbnQqOa47FvUJR3CJ-Hd_WzfmyO4EMSv43Q568zm7hSK5pLpO-68LjZ2_)
 
-#### C4_blue_new (**without** `!NEW_C4_STYLE=1`)
+#### C4_blue_new (**without** `!$NEW_C4_STYLE=1`)
 
 C4_blue_new is a modernized version of C4_blue with rounded rectangles and all base elements are drawn with a with background (like a wireframe) only the external elements use a gray background.
 
 >[!WARNING]
-> C4_blue_new is a new theme and does not require `!NEW_C4_STYLE=1`. Using both together may lead to unexpected results.
+> C4_blue_new is a new theme and does not require `!$NEW_C4_STYLE=1`. Using both together may lead to unexpected results.
 
 ```plantuml
 !theme C4_blue_new from https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/themes
@@ -238,12 +238,12 @@ Theme [C4_brown](https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/m
 
 [![brown theme sample - open link](https://www.plantuml.com/plantuml/svg/hOyn2eD044LxJw47q6ciKXaadO4K2Id3gXCLPcUNcLaajy-QCwJwdm_lmU_Kd5ZoL5IseiUoRr-ZX9tBjmHVhcPHJm3YzcRPR4rZKfGfi25RCmKFaHmVVAqsqpP2tzQtOtfS1_1E3GL-OYsgZITAC_v76ZFnWJkgdOakX3wp-ios0HVakOd7fowtd5y0 "brown theme sample")](https://www.plantuml.com/plantuml/uml/hOyn2eD044LxJw47q6ciKXaadO4K2Id3gXCLPcUNcLaajy-QCwJwdm_lmU_Kd5ZoL5IseiUoRr-ZX9tBjmHVhcPHJm3YzcRPR4rZKfGfi25RCmKFaHmVVAqsqpP2tzQtOtfS1_1E3GL-OYsgZITAC_v76ZFnWJkgdOakX3wp-ios0HVakOd7fowtd5y0)
 
-#### C4_brown_new (**without** `!NEW_C4_STYLE=1`)
+#### C4_brown_new (**without** `!$NEW_C4_STYLE=1`)
 
 C4_brown_new is a modernized version of C4_brown with rounded rectangles and all base elements are drawn with a with background (like a wireframe) only the external elements use a gray background.
 
 >[!WARNING]
-> C4_brown_new is a new theme and does not require `!NEW_C4_STYLE=1`. Using both together may lead to unexpected results.
+> C4_brown_new is a new theme and does not require `!$NEW_C4_STYLE=1`. Using both together may lead to unexpected results.
 
 ```plantuml
 !theme C4_brown_new from https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/themes
@@ -261,12 +261,12 @@ Theme [C4_green](https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/m
 
 [![green theme sample - open link](https://www.plantuml.com/plantuml/svg/hO-noeD048Hxdq8VGBUn-Yj_99s150afmwaJ5VREOtUFaBVFcMT8DSF0zy5qQauiUIugM-5HzkrZ4I2KJzbzkPf5_ICIzsgMpTOq9eLCUp04QwRTKsGN3hvMctaRgM_hop7TpWDvfmQXhrYBQWiJfnc_aSPClEaAjN_c4yDdLk_PDc11c9juVEfoo_a1 "green theme sample")](https://www.plantuml.com/plantuml/uml/hO-noeD048Hxdq8VGBUn-Yj_99s150afmwaJ5VREOtUFaBVFcMT8DSF0zy5qQauiUIugM-5HzkrZ4I2KJzbzkPf5_ICIzsgMpTOq9eLCUp04QwRTKsGN3hvMctaRgM_hop7TpWDvfmQXhrYBQWiJfnc_aSPClEaAjN_c4yDdLk_PDc11c9juVEfoo_a1)
 
-#### C4_green_new (**without** `!NEW_C4_STYLE=1`)
+#### C4_green_new (**without** `!$NEW_C4_STYLE=1`)
 
 C4_green_new is a modernized version of C4_green with rounded rectangles and all base elements are drawn with a with background (like a wireframe) only the external elements use a gray background.
 
 >[!WARNING]
-> C4_green_new is a new theme and does not require `!NEW_C4_STYLE=1`. Using both together may lead to unexpected results.
+> C4_green_new is a new theme and does not require `!$NEW_C4_STYLE=1`. Using both together may lead to unexpected results.
 
 ```plantuml
 !theme C4_green_new from https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/themes
@@ -314,12 +314,12 @@ Theme [C4_violet](https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/
 
 [![violet theme sample - open link](https://www.plantuml.com/plantuml/svg/hS_12i8m383X-vvYUu0jbvqyJOQt2HuKZz9jSIiaRMbInRUtzHay9GJ-3pA8cgY9gMfqHyPwx1ylwmcrVaRFzQuQv00GpRlRhEvfJe9nyKxHQRTuXa365Q0LNSdECFRjfPnkvmdOY6A4donLOzr2QSN_e24N7xYYw97eHCYvbNlM9jpGhLqeJmrvo_CB "violet theme sample")](https://www.plantuml.com/plantuml/uml/hS_12i8m383X-vvYUu0jbvqyJOQt2HuKZz9jSIiaRMbInRUtzHay9GJ-3pA8cgY9gMfqHyPwx1ylwmcrVaRFzQuQv00GpRlRhEvfJe9nyKxHQRTuXa365Q0LNSdECFRjfPnkvmdOY6A4donLOzr2QSN_e24N7xYYw97eHCYvbNlM9jpGhLqeJmrvo_CB)
 
-#### C4_violet_new (**without** `!NEW_C4_STYLE=1`)
+#### C4_violet_new (**without** `!$NEW_C4_STYLE=1`)
 
 C4_violet_new is a modernized version of C4_violet with rounded rectangles and all base elements are drawn with a with background (like a wireframe) only the external elements use a gray background.
 
 >[!WARNING]
-> C4_violet_new is a new theme and does not require `!NEW_C4_STYLE=1`. Using both together may lead to unexpected results.
+> C4_violet_new is a new theme and does not require `!$NEW_C4_STYLE=1`. Using both together may lead to unexpected results.
 
 ```plantuml
 !theme C4_violet_new from https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/themes
@@ -547,10 +547,10 @@ If you have any interesting theme, you can also propose a pull request so that w
 ```plantuml
 !$ROUNDED_BOX_SIZE ?= 25
 !$EIGHT_SIDED_SIZE ?= 18
-!ROUNDED_STYLE ?= 0
+!$ROUNDED_STYLE ?= 0
 ```
 
-`ROUNDED_STYLE` is without a `$` because it can be set via command line too (`-DROUNDED_STYLE=1`). All predefined `*_new` themes use rounded corners by default (`!ROUNDED_STYLE ?= 1`).
+`$ROUNDED_STYLE` is without a `$` because it can be set via command line too (`-D$ROUNDED_STYLE=1`). All predefined `*_new` themes use rounded corners by default (`!$ROUNDED_STYLE ?= 1`).
 
 ### (C4 styled) Sequence diagram and themes
 

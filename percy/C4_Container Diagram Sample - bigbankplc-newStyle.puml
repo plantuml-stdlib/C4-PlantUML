@@ -1,6 +1,6 @@
 @startuml
 
-!NEW_C4_STYLE = 1
+!$NEW_C4_STYLE = 1
 
 ' convert it with additional command line argument -DRELATIVE_INCLUDE="./.." to use locally
 !if %variable_exists("RELATIVE_INCLUDE")
